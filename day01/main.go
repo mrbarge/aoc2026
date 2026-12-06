@@ -7,7 +7,7 @@ import (
 	"os"
 	"slices"
 
-	"github.com/mrbarge/aoc206/helper"
+	"github.com/mrbarge/aoc2026/helper"
 )
 
 func sortOccurrences(lines []int) (keys []int) {
